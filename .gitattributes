@@ -1,0 +1,5 @@
+*.bat text eol=crlf
+使用说明.txt text eol=crlf
+pcb_template.txt text eol=lf
+*.py text eol=lf
+*.md text eol=lf
